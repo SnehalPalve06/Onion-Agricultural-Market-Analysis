@@ -18,6 +18,7 @@ Exploratory Data Analysis (EDA), statistical analysis, and data visualization te
 
 
   ## 📂 Project Structure
+
   Onion-Agricultural-Market-Analysis/
 │
 ├── data/
@@ -39,7 +40,6 @@ Exploratory Data Analysis (EDA), statistical analysis, and data visualization te
 │
 ├── requirements.txt
 └── README.md
-
 
 ##  🛠️ Technologies Used
 
